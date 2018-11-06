@@ -1,5 +1,6 @@
 # Starting Carrier Commander
-After finishing the [installation], there will be a small fighter icon in the top right corner. Click it to get the following UI:
+After finishing the [installation](https://github.com/Laserzwei/CarrierCommander/wiki/Install-Instructions), there will be a small fighter icon in the top right corner. Click it to get the following UI:
+
 ![](https://i.imgur.com/biVEIX7.png)
 
 Clicking any button with [A]ctivate will start the according command. It may take up to 30s to see the icon on the right to change its color and text. Clicking any button with [D]eactivate will stop the command. If fighters are still buzzing around, you will see the indicator turn orange and tell you how many fighters are returning to their homebase:
