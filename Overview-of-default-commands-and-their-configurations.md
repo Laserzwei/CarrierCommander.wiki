@@ -17,7 +17,7 @@ When checked attack-fighters will target civil-ships that are from a hostile fac
 **Attack Stations**
 
 When checked attack-fighters will also target hostile stations. This can bring in additional defense forces from the station-owners. Stations by default have the lowest attack priority and thus will be attacked last. ()
-This can be changed in the [config]
+This can be changed in the [config](https://github.com/Laserzwei/CarrierCommander/wiki/Config)
 
 **re-targeting threshold distance**-Slider
 
