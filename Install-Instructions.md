@@ -10,7 +10,7 @@ This will overwrite:
 
 /data/scripts/entity/shipfounder.lua
 
-If another mod utilizes any of these two files, look [here]
+If another mod utilizes any of these two files, look in [Mod conflict resolving](https://github.com/Laserzwei/CarrierCommander/wiki/Mod-conflict-resolving)
 
 Then put the __content__ of the /mods/ folder, from the .zip file, into /steam/.../Avorion/mods/ (You might need to create the /mods/ folder first).
 
