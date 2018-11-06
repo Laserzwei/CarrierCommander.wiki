@@ -10,4 +10,4 @@ The command finishes only **after** the icon turns into a dull gray. Clicking it
 
 The *Dock all Fighters* command will stop all other ([A]ctive) commands and shows the docking of all their fighters in its own indicator. While it's still active the last actions of the other commands will still be visible, but they won't be acting anymore. After the last fighter has docked, these indicators will become gray too.
 
-Most commands come with a bunch of different [configurations]
+Continue [here](https://github.com/Laserzwei/CarrierCommander/wiki/Overview-of-default-commands-and-their-configurations) to see the other commands and their configurations.
