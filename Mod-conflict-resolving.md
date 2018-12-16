@@ -9,7 +9,7 @@ Then you are likely to run into mod conflicts.
 
 ***
 
-In case of **/shipfounder.lua**:
+In case of **/shipfounder.lua**: **(not required for CC1.10.1 / beta 0.20 Avorion)**
 
 Go to /Avorion/data/scripts/entity/shipfounder.lua and open it in your favorite text editor(e.g. Notepad++). Only one line has to be modified, but it's crucial for alliance ships to be able to use the CC mod.
 
