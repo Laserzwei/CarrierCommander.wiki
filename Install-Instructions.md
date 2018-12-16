@@ -8,7 +8,7 @@ This will overwrite:
 
 /data/scripts/entity/init.lua
 
-/data/scripts/entity/shipfounder.lua
+/data/scripts/entity/shipfounder.lua (not required for CC1.10 / beta 0.20 Avorion)
 
 If another mod utilizes any of these two files, look in [Mod conflict resolving](https://github.com/Laserzwei/CarrierCommander/wiki/Mod-conflict-resolving)
 
